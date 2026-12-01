@@ -1,4 +1,6 @@
-from django.urls import path
-from .views import FeedbackListCreate
+from rest_framework.routers import DefaultRouter
+from .views import FeedbackViewSet
 
-urlpatterns = [path("feedback/", FeedbackListCreate.as_view())]
+router = DefaultRouter()
+router.register("feedback", FeedbackViewSet, basename="feedback")
+urlpatterns = router.urls
