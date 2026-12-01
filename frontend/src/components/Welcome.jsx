@@ -7,7 +7,7 @@ export default function Welcome({ onOpen, onNavigate, mood, onMoodChange }) {
   return (
     <div className="welcome-panel">
       <div className="welcome-title">
-        <Spark size={13} /> Claude Code <b>v1.1.0</b>
+        <Spark size={13} /> Claude Code <b>v1.1.1</b>
       </div>
 
       <div className="welcome-main">

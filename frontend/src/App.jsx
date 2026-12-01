@@ -74,7 +74,7 @@ export default function App() {
           <div className="terminal-titlebar">
             <div className="traffic-lights" aria-hidden="true"><i /><i /><i /></div>
             <span>sanjay — claude — 85×25</span>
-            <small>v1.1.0</small>
+            <small>v1.1.1</small>
           </div>
 
           <div className="terminal-content">
