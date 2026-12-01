@@ -11,7 +11,7 @@ export default function Welcome({ onOpen, onNavigate, mood, onMoodChange }) {
       </div>
 
       <div className="welcome-main">
-        <h1 className="welcome-message">Welcome back, Sanjay!</h1>
+        <h1 className="welcome-message">Welcome to Sanjay's Portfolio!</h1>
         <Mascot mood={mood} />
         <MoodSwitch mood={mood} onChange={onMoodChange} />
         <p className="welcome-role">Full Stack Python Developer</p>
