@@ -2,7 +2,7 @@
 
 A personal developer portfolio featuring a Claude-inspired terminal interface, interactive sections, and a minimal developer-focused design.
 
-🌐 **Live Portfolio:** [View Portfolio](https://claude-inspired-portfolio-l0bgzhngh-zanjay7s-projects.vercel.app/)
+🌐 **Live Portfolio:** [View Portfolio](https://claude-inspired-portfolio.vercel.app/)
 
 ## ✨ Features
 
