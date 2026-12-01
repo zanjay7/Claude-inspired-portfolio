@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -20,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-%nw5phyeeq-b%sz_+rvv@9rpzg+owb(v&lxfdgnhrf!wzg-fsy'
+SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'django-insecure-%nw5phyeeq-b%sz_+rvv@9rpzg+owb(v&lxfdgnhrf!wzg-fsy')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -51,19 +52,19 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    "corsheaders.middleware.CorsMiddleware", 
 ]
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
 ]
-CORS_ALLOWED_ORIGINS = ["http://localhost:5173"] 
 
 ROOT_URLCONF = 'config.urls'
 
 REST_FRAMEWORK = {
     "DEFAULT_THROTTLE_RATES": {"anon": "10/min"},
+    "DEFAULT_PAGINATION_CLASS": "rest_framework.pagination.PageNumberPagination",
+    "PAGE_SIZE": 20,
 }
 TEMPLATES = [
     {

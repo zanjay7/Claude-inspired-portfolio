@@ -73,7 +73,7 @@ export default function FeedbackForm({ onPosted, onBack }) {
         <small className="counter">{message.length}/{MESSAGE_MAX}</small>
       </label>
 
-      <input className="trap" tabIndex={-1} autoComplete="off" aria-hidden="true" value={trap} onChange={(e) => setTrap(e.target.value)} name="website" />
+      <input className="trap" tabIndex={-1} autoComplete="new-password" aria-hidden="true" value={trap} onChange={(e) => setTrap(e.target.value)} name={`hp_${Date.now()}`} />
 
       {status === "error" && <p className="form-error" role="alert">{error}</p>}
 
